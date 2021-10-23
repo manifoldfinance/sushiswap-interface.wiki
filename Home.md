@@ -1,40 +1,21 @@
+## Browserslist support (latest)
 
-
-```js
-export const ARCHER_RELAY_URI: { [chainId in ChainId]?: string } = {
-  [ChainId.MAINNET]: 'https://api.archerdao.io/v1/transaction',
-}
-
-export const ARCHER_GAS_URI: { [chainId in ChainId]?: string } = {
-  [ChainId.MAINNET]: 'https://api.archerdao.io/v1/gas',
-}
-
-
-////// swap callback.ts \\\\\\
-
-<<<<<<< canary -- Incoming Change
-            .then(({ signedTx, fullTx }) => {
-              const hash = keccak256(signedTx)
-=======
-            .then(async ({ signedTx, fullTx }) => {
-              const hash = ethers.utils.keccak256(signedTx)
-
-
-
-/////// src/pages/exchange/swap/[[...tokens]].tsx \\\\\\\\
-
-              <<<<<<< canary -- Incoming Change
-              =======
-              import { ARCHER_RELAY_URI, INITIAL_ALLOWED_SLIPPAGE } from '../../../constants'
-              import {
-                ARCHER_ROUTER_ADDRESS,
-                ChainId,
-                Currency,
-                CurrencyAmount,
-                JSBI,
-                Token,
-                TradeType,
-                Trade as V2Trade,
-              } from '@sushiswap/sdk'
-              =======
+```diff
+- and_chr 92
++ and_chr 94
+- and_ff 90
+- chrome 90
++ chrome 94
++ chrome 93
++ chrome 87
++ edge 94
++ edge 93
+- firefox 90
++ firefox 92
+- ios_saf 14.5-14.7
++ ios_saf 15
++ ios_saf 14.5-14.8
++ ios_saf 12.2-12.5
+- opera 77
++ samsung 15.0
 ```
