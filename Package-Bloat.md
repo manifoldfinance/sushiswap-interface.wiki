@@ -1,3 +1,6 @@
+
+
+```
 @sushiswap/interface@0.0.0 /Users/sbacha/sushi
 └─┬ @web3-react/torus-connector@6.1.9
   └─┬ @toruslabs/torus-embed@1.13.2
@@ -18,7 +21,7 @@
                 └── express@4.17.1
 
 @ledgerhq/hw-transport-u2f@4.24.0
-
+```
 
 
 
@@ -26,7 +29,10 @@ Minified:
 38kB
 Gzipped:
 10kB
+```
 $ npm ls rtcpeerconnection-shim
+```
+```
 @sushiswap/interface@0.0.0 /Users/sbacha/sushi
 └─┬ @keystonehq/keystone-connector@0.8.6
   └─┬ @keystonehq/keystone-subprovider@0.8.6
@@ -35,15 +41,17 @@ $ npm ls rtcpeerconnection-shim
         └─┬ webrtc-adapter@7.7.1
           └── rtcpeerconnection-shim@1.2.15
 
+```
 
-
-
+```sh
 $ npm ls @jimp/core
+````
+```
 @sushiswap/interface@0.0.0 /Users/sbacha/sushi
 └─┬ node-vibrant@3.1.6
   └─┬ @jimp/custom@0.16.1
     └── @jimp/core@0.16.1
-
+```
 
 node-vibrant@3.1.6
 
